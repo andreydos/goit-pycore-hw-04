@@ -1,0 +1,15 @@
+# Віртуальне оточення Python
+venv/
+.venv/
+env/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Розподіли та збірки
+*.egg-info/
+dist/
+build/
